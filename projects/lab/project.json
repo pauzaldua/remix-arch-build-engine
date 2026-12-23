@@ -1,0 +1,2302 @@
+{
+ "labMade": {},
+ "projectName": "",
+ "variations": 1,
+ "volumes": [
+  {
+   "id": "kvn3qbv",
+   "name": "Building",
+   "x": 0,
+   "z": 0,
+   "w": 15,
+   "d": 15,
+   "floors": 6,
+   "floorH": 3.1,
+   "y0": 0,
+   "rot": 0,
+   "idIndex": 0
+  }
+ ],
+ "styleId": "clay",
+ "settingId": "plaza",
+ "lightId": "golden",
+ "weatherId": "clear",
+ "seasonId": "summer",
+ "extra": "",
+ "aspect": "3:2",
+ "imageSize": "2K",
+ "site": null,
+ "matchPhoto": true,
+ "gridOpacity": 0.6,
+ "camLock": false,
+ "cameras": [],
+ "lastPose": {
+  "pos": [
+   50,
+   58,
+   92
+  ],
+  "target": [
+   -2,
+   4,
+   2
+  ],
+  "fov": 34
+ },
+ "renders": [
+  {
+   "id": "r_mx3elo7h",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/out.jpg",
+   "created": 1796051377797,
+   "camera": {
+    "pos": [
+     44.00000000000001,
+     52,
+     60
+    ],
+    "target": [
+     3,
+     6,
+     0
+    ],
+    "fov": 35
+   },
+   "aspect": "1:1",
+   "volumes": [
+    {
+     "id": "4938ndo",
+     "name": "Mid-rise block",
+     "x": -6,
+     "z": -2,
+     "w": 14,
+     "d": 10,
+     "floors": 3,
+     "floorH": 3.2,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "om39fvg",
+     "name": "Tower",
+     "x": 9,
+     "z": -1,
+     "w": 13,
+     "d": 13,
+     "floors": 8,
+     "floorH": 3.2,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "6kufmjn",
+     "name": "Arcade wing",
+     "x": 0,
+     "z": 10,
+     "w": 24,
+     "d": 3.5,
+     "floors": 1,
+     "floorH": 4.5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    }
+   ],
+   "styleId": "mediterranean",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "extra": "",
+   "ms": 25989,
+   "capFov": 31.684586849602606,
+   "cuts": {
+    "om39fvg": {
+     "floors": {
+      "2": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_f2.jpg",
+      "3": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_f3.jpg",
+      "4": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_f4.jpg",
+      "5": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_f5.jpg",
+      "6": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_f6.jpg",
+      "7": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_f7.jpg"
+     },
+     "plate": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_plate.jpg",
+     "dollhouse": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_doll.jpg",
+     "stages": {
+      "plot": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_plot.jpg",
+      "dig": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_dig.jpg",
+      "facade": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_facade.jpg",
+      "f1": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_build_f1.jpg",
+      "f2": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_build_f2.jpg",
+      "f3": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_build_f3.jpg"
+     }
+    },
+    "__site": {
+     "floors": {},
+     "stages": {
+      "plot": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/site_plot.jpg"
+     }
+    },
+    "site:om39fvg": {
+     "floors": {},
+     "stages": {
+      "facade": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_facade.jpg",
+      "frame": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/site_om39fvg_frame.jpg",
+      "rise": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/site_om39fvg_rise.jpg"
+     }
+    },
+    "site:4938ndo": {
+     "floors": {},
+     "stages": {
+      "frame": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/site_4938ndo_frame.jpg",
+      "rise": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/site_4938ndo_rise.jpg",
+      "facade": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/site_4938ndo_facade.jpg"
+     }
+    },
+    "site:6kufmjn": {
+     "floors": {},
+     "stages": {
+      "facade": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/site_6kufmjn_facade.jpg",
+      "frame": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/site_6kufmjn_frame.jpg"
+     }
+    }
+   },
+   "motion": {
+    "behind": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/motion_behind.jpg",
+    "depth": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/motion_depth.jpg",
+    "behindDepth": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/motion_behind_depth.jpg",
+    "plotDepth": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/om39fvg_build_plot_depth.jpg",
+    "plates": {
+     "r_mx3qh41s": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/motion_behind_r_mx3qh41s.jpg",
+     "r_mx3qkuo8": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/cut/motion_behind_r_mx3qkuo8.jpg"
+    }
+   },
+   "parts": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/parts.jpg",
+   "analysis": {
+    "seg": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/seg.jpg",
+    "depth": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/depth.jpg"
+   }
+  },
+  {
+   "id": "r_mx3qh41s",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3qh41s/out.jpg",
+   "created": 1796071346958,
+   "camera": {
+    "pos": [
+     44.00000000000001,
+     52,
+     60
+    ],
+    "target": [
+     3,
+     6,
+     0
+    ],
+    "fov": 35
+   },
+   "aspect": "1:1",
+   "volumes": [
+    {
+     "id": "4938ndo",
+     "name": "Mid-rise block",
+     "x": -6,
+     "z": -2,
+     "w": 14,
+     "d": 10,
+     "floors": 3,
+     "floorH": 3.2,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "om39fvg",
+     "name": "Tower",
+     "x": 9,
+     "z": -1,
+     "w": 13,
+     "d": 13,
+     "floors": 8,
+     "floorH": 3.2,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "6kufmjn",
+     "name": "Arcade wing",
+     "x": 0,
+     "z": 10,
+     "w": 24,
+     "d": 3.5,
+     "floors": 1,
+     "floorH": 4.5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    }
+   ],
+   "styleId": "mediterranean",
+   "settingId": "plaza",
+   "lightId": "blue",
+   "extra": "",
+   "ms": 52229,
+   "capFov": 31.684586849602606,
+   "parentId": "r_mx3elo7h",
+   "weatherId": "clear"
+  },
+  {
+   "id": "r_mx3qkuo8",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3qkuo8/out.jpg",
+   "created": 1796071500035,
+   "camera": {
+    "pos": [
+     44.00000000000001,
+     52,
+     60
+    ],
+    "target": [
+     3,
+     6,
+     0
+    ],
+    "fov": 35
+   },
+   "aspect": "1:1",
+   "volumes": [
+    {
+     "id": "4938ndo",
+     "name": "Mid-rise block",
+     "x": -6,
+     "z": -2,
+     "w": 14,
+     "d": 10,
+     "floors": 3,
+     "floorH": 3.2,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "om39fvg",
+     "name": "Tower",
+     "x": 9,
+     "z": -1,
+     "w": 13,
+     "d": 13,
+     "floors": 8,
+     "floorH": 3.2,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "6kufmjn",
+     "name": "Arcade wing",
+     "x": 0,
+     "z": 10,
+     "w": 24,
+     "d": 3.5,
+     "floors": 1,
+     "floorH": 4.5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    }
+   ],
+   "styleId": "mediterranean",
+   "settingId": "plaza",
+   "lightId": "night",
+   "extra": "",
+   "ms": 30713,
+   "capFov": 31.684586849602606,
+   "parentId": "r_mx3elo7h",
+   "weatherId": "clear"
+  },
+  {
+   "id": "r_mx3rx76ql4",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rx76ql4/out.jpg",
+   "created": 1796073752117,
+   "camera": {
+    "pos": [
+     44.00000000000001,
+     52,
+     60
+    ],
+    "target": [
+     3,
+     6,
+     0
+    ],
+    "fov": 35
+   },
+   "aspect": "1:1",
+   "volumes": [
+    {
+     "id": "4938ndo",
+     "name": "Mid-rise block",
+     "x": -6,
+     "z": -2,
+     "w": 14,
+     "d": 10,
+     "floors": 3,
+     "floorH": 3.2,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "om39fvg",
+     "name": "Tower",
+     "x": 9,
+     "z": -1,
+     "w": 13,
+     "d": 13,
+     "floors": 8,
+     "floorH": 3.2,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "6kufmjn",
+     "name": "Arcade wing",
+     "x": 0,
+     "z": 10,
+     "w": 24,
+     "d": 3.5,
+     "floors": 1,
+     "floorH": 4.5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    }
+   ],
+   "styleId": "mediterranean",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "extra": "",
+   "ms": 27004,
+   "capFov": 31.684586849602606,
+   "parts": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3elo7h/parts.jpg",
+   "parentId": "r_mx3elo7h",
+   "edit": "Walls / cladding \u2192 Terracotta"
+  },
+  {
+   "id": "r_mx4cku0v",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4cku0v/out.jpg",
+   "created": 1796108476471,
+   "camera": {
+    "pos": [
+     52.00000000000001,
+     50.00000000000001,
+     65.99999999999999
+    ],
+    "target": [
+     0,
+     9,
+     0
+    ],
+    "fov": 36
+   },
+   "aspect": "3:2",
+   "volumes": [
+    {
+     "id": "hall",
+     "name": "Hall",
+     "x": 0,
+     "z": 0,
+     "w": 30,
+     "d": 20,
+     "floors": 3,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "drum",
+     "name": "Drum",
+     "shape": "cylinder",
+     "x": 0,
+     "z": 0,
+     "w": 14,
+     "d": 14,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 15,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "dome",
+     "name": "Dome",
+     "shape": "dome",
+     "x": 0,
+     "z": 0,
+     "w": 14,
+     "d": 14,
+     "floors": 1,
+     "floorH": 8,
+     "y0": 19,
+     "rot": 0,
+     "idIndex": 2
+    },
+    {
+     "id": "portico",
+     "name": "Portico",
+     "shape": "colonnade",
+     "count": 8,
+     "x": 0,
+     "z": 12.5,
+     "w": 24,
+     "d": 4,
+     "floors": 1,
+     "floorH": 10,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    },
+    {
+     "id": "ped",
+     "name": "Pediment",
+     "shape": "gable",
+     "x": 0,
+     "z": 12.5,
+     "w": 5,
+     "d": 24,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 10,
+     "rot": 90,
+     "idIndex": 4
+    }
+   ],
+   "styleId": "neoclassical",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "weatherId": "clear",
+   "extra": "",
+   "ms": 56119,
+   "capFov": 32.60076666395067,
+   "cuts": {
+    "dome": {
+     "floors": {
+      "2": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4cku0v/cut/dome_f2.jpg"
+     },
+     "dollhouse": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4cku0v/cut/dome_doll.jpg",
+     "plate": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4cku0v/cut/dome_plate.jpg"
+    },
+    "drum": {
+     "floors": {},
+     "dollhouse": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4cku0v/cut/drum_doll.jpg"
+    },
+    "portico": {
+     "floors": {
+      "2": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4cku0v/cut/portico_f2.jpg"
+     },
+     "plate": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4cku0v/cut/portico_plate.jpg"
+    }
+   }
+  },
+  {
+   "id": "r_mx4cw9gb",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4cw9gb/out.jpg",
+   "created": 1796109004462,
+   "camera": {
+    "pos": [
+     50,
+     58,
+     92
+    ],
+    "target": [
+     -2,
+     4,
+     2
+    ],
+    "fov": 34
+   },
+   "aspect": "16:9",
+   "volumes": [
+    {
+     "id": "court",
+     "name": "Cloister",
+     "shape": "courtyard",
+     "x": 0,
+     "z": 0,
+     "w": 30,
+     "d": 30,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "pav",
+     "name": "Pavilion",
+     "x": 0,
+     "z": 0,
+     "w": 8,
+     "d": 8,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "pyr",
+     "name": "Pavilion roof",
+     "shape": "pyramid",
+     "x": 0,
+     "z": 0,
+     "w": 8.6,
+     "d": 8.6,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 5,
+     "rot": 0,
+     "idIndex": 2
+    },
+    {
+     "id": "tower",
+     "name": "Tower",
+     "shape": "cylinder",
+     "x": 18,
+     "z": -18,
+     "w": 7,
+     "d": 7,
+     "floors": 6,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    },
+    {
+     "id": "spire",
+     "name": "Spire",
+     "shape": "cone",
+     "x": 18,
+     "z": -18,
+     "w": 7.4,
+     "d": 7.4,
+     "floors": 1,
+     "floorH": 9,
+     "y0": 24,
+     "rot": 0,
+     "idIndex": 4
+    },
+    {
+     "id": "market",
+     "name": "Market hall",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 5
+    },
+    {
+     "id": "vault",
+     "name": "Market vault",
+     "shape": "vault",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 8,
+     "rot": 0,
+     "idIndex": 6
+    },
+    {
+     "id": "hall",
+     "name": "Pitched hall",
+     "shape": "gable",
+     "x": 27,
+     "z": 8,
+     "w": 18,
+     "d": 12,
+     "floors": 1,
+     "floorH": 8,
+     "y0": 0,
+     "rot": 90,
+     "idIndex": 7
+    },
+    {
+     "id": "gate",
+     "name": "Gate",
+     "shape": "arch",
+     "x": 0,
+     "z": 24,
+     "w": 11,
+     "d": 3,
+     "floors": 1,
+     "floorH": 10,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 8
+    },
+    {
+     "id": "ramp",
+     "name": "Stepped ramp",
+     "shape": "wedge",
+     "x": -27,
+     "z": 24,
+     "w": 12,
+     "d": 10,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 9
+    }
+   ],
+   "styleId": "moorish",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "weatherId": "clear",
+   "extra": "",
+   "ms": 51335,
+   "capFov": 30.769293133180103
+  },
+  {
+   "id": "r_mx44xzu1",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx44xzu1/out.jpg",
+   "created": 1796095672527,
+   "camera": {
+    "pos": [
+     25.459565639602644,
+     1.7000000000000033,
+     28.11716541082126
+    ],
+    "target": [
+     5.386520053021936,
+     4.074044476955223,
+     5.948792585995093
+    ],
+    "fov": 57.97111382534279
+   },
+   "aspect": "3:2",
+   "site": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/site/mx3fkrhp_site_lot.jpg",
+   "matchPhoto": true,
+   "volumes": [
+    {
+     "id": "v0",
+     "name": "Corner block",
+     "x": 0,
+     "z": 0,
+     "w": 15,
+     "d": 15,
+     "floors": 8,
+     "floorH": 3.1,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    }
+   ],
+   "styleId": "biophilic",
+   "settingId": "plaza",
+   "lightId": "night",
+   "weatherId": "fog",
+   "seasonId": "winter",
+   "extra": "",
+   "ms": 75495,
+   "capFov": 53
+  },
+  {
+   "id": "r_mx4il6sz2u",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4il6sz2u/out.jpg",
+   "created": 1796118513813,
+   "camera": {
+    "pos": [
+     25.518687191295225,
+     4.674004477755218,
+     28.182458372681495
+    ],
+    "target": [
+     5.386520053021936,
+     4.074044476955223,
+     5.948792585995093
+    ],
+    "fov": 57.97111382534279
+   },
+   "aspect": "3:2",
+   "styleId": "",
+   "settingId": "",
+   "lightId": "",
+   "extra": "",
+   "ms": 0,
+   "capFov": 57.97111382534279,
+   "volumes": [],
+   "photo": true,
+   "edit": "interior",
+   "scene": "interior",
+   "parts": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4il6sz2u/parts.jpg",
+   "partsScene": "interior"
+  },
+  {
+   "id": "r_mx4im889c0",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4im889c0/out.jpg",
+   "created": 1796118598385,
+   "camera": {
+    "pos": [
+     25.518687191295225,
+     4.674004477755218,
+     28.182458372681495
+    ],
+    "target": [
+     5.386520053021936,
+     4.074044476955223,
+     5.948792585995093
+    ],
+    "fov": 57.97111382534279
+   },
+   "aspect": "3:2",
+   "styleId": "",
+   "settingId": "",
+   "lightId": "",
+   "extra": "",
+   "ms": 35987,
+   "capFov": 57.97111382534279,
+   "volumes": [],
+   "photo": true,
+   "edit": "Renovated: New flooring, Furnish (staging), Declutter & tidy",
+   "scene": "interior",
+   "parentId": "r_mx4il6sz2u"
+  },
+  {
+   "id": "r_mx4iqabnvb",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4iqabnvb/out.jpg",
+   "created": 1796118751626,
+   "camera": {
+    "pos": [
+     25.518687191295225,
+     4.674004477755218,
+     28.182458372681495
+    ],
+    "target": [
+     5.386520053021936,
+     4.074044476955223,
+     5.948792585995093
+    ],
+    "fov": 68.73843089975232
+   },
+   "aspect": "3:2",
+   "styleId": "",
+   "settingId": "",
+   "lightId": "",
+   "extra": "",
+   "ms": 0,
+   "capFov": 68.73843089975232,
+   "volumes": [],
+   "photo": true,
+   "edit": "ruin"
+  },
+  {
+   "id": "r_mx4iqetkf2",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4iqetkf2/out.jpg",
+   "created": 1796118805407,
+   "camera": {
+    "pos": [
+     25.518687191295225,
+     4.674004477755218,
+     28.182458372681495
+    ],
+    "target": [
+     5.386520053021936,
+     4.074044476955223,
+     5.948792585995093
+    ],
+    "fov": 68.73843089975232
+   },
+   "aspect": "3:2",
+   "styleId": "",
+   "settingId": "",
+   "lightId": "",
+   "extra": "",
+   "ms": 47575,
+   "capFov": 68.73843089975232,
+   "volumes": [],
+   "photo": true,
+   "edit": "Renovated: Repair stone, Rebuild roof, New shutters & doors, Remove clutter (full transformation, keep character)",
+   "parentId": "r_mx4iqabnvb",
+   "scene": "building",
+   "renoTl": {
+    "strip": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4iqetkf2/cut/reno_strip.jpg",
+    "works": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4iqetkf2/cut/reno_works.jpg"
+   }
+  },
+  {
+   "id": "r_mx4irk85d0",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4irk85d0/out.jpg",
+   "created": 1796118811075,
+   "camera": {
+    "pos": [
+     25.518687191295225,
+     4.674004477755218,
+     28.182458372681495
+    ],
+    "target": [
+     5.386520053021936,
+     4.074044476955223,
+     5.948792585995093
+    ],
+    "fov": 74.46364600630514
+   },
+   "aspect": "3:2",
+   "styleId": "",
+   "settingId": "",
+   "lightId": "",
+   "extra": "",
+   "ms": 0,
+   "capFov": 74.46364600630514,
+   "volumes": [],
+   "photo": true,
+   "edit": "backyard",
+   "scene": "outdoor",
+   "parts": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4irk85d0/parts.jpg",
+   "partsScene": "outdoor"
+  },
+  {
+   "id": "r_mx4iskombt",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4iskombt/out.jpg",
+   "created": 1796118880732,
+   "camera": {
+    "pos": [
+     25.518687191295225,
+     4.674004477755218,
+     28.182458372681495
+    ],
+    "target": [
+     5.386520053021936,
+     4.074044476955223,
+     5.948792585995093
+    ],
+    "fov": 74.46364600630514
+   },
+   "aspect": "3:2",
+   "styleId": "",
+   "settingId": "",
+   "lightId": "",
+   "extra": "",
+   "ms": 22086,
+   "capFov": 74.46364600630514,
+   "volumes": [],
+   "photo": true,
+   "edit": "Renovated: Clear & clean, New paving, Planting & lawn, Pergola & shade, Outdoor furniture, Outdoor lighting (keep character)",
+   "scene": "outdoor",
+   "parentId": "r_mx4irk85d0",
+   "renoTl": {
+    "strip": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4iskombt/cut/reno_strip.jpg",
+    "works": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4iskombt/cut/reno_works.jpg"
+   }
+  },
+  {
+   "id": "r_mx3rrtud57",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rrtud57/out.jpg",
+   "created": 1796073473859,
+   "camera": {
+    "pos": [
+     16.830387001644244,
+     1.7000000000000033,
+     20.33568606583855
+    ],
+    "target": [
+     -3.242658584936464,
+     4.074044476955223,
+     -1.8326867589876166
+    ],
+    "fov": 57.97111382534279
+   },
+   "aspect": "3:2",
+   "styleId": "",
+   "settingId": "",
+   "lightId": "",
+   "extra": "",
+   "ms": 0,
+   "capFov": 57.97111382534279,
+   "volumes": [],
+   "photo": true,
+   "edit": "calle_valencia",
+   "parts": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rrtud57/parts.jpg",
+   "motion": {
+    "plates": {
+     "r_mx3rtroqid": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rrtud57/cut/motion_behind_r_mx3rtroqid.jpg"
+    },
+    "behind": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rrtud57/cut/motion_behind.jpg",
+    "depth": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rrtud57/cut/motion_depth.jpg",
+    "depths": {
+     "r_mx3rtroqid": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rrtud57/cut/motion_depth_r_mx3rtroqid.jpg"
+    },
+    "behindDepth": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rrtud57/cut/motion_behind_depth.jpg"
+   }
+  },
+  {
+   "id": "r_mx3rtroqid",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rtroqid/out.jpg",
+   "created": 1796073617464,
+   "camera": {
+    "pos": [
+     16.830387001644244,
+     1.7000000000000033,
+     20.33568606583855
+    ],
+    "target": [
+     -3.242658584936464,
+     4.074044476955223,
+     -1.8326867589876166
+    ],
+    "fov": 57.97111382534279
+   },
+   "aspect": "3:2",
+   "styleId": "",
+   "settingId": "",
+   "lightId": "",
+   "extra": "",
+   "ms": 52968,
+   "capFov": 57.97111382534279,
+   "volumes": [],
+   "photo": true,
+   "edit": "Renovated: Insulate & re-render, New windows, Green roof, Caf\u00e9 ground floor, New balconies, Add a storey",
+   "parentId": "r_mx3rrtud57",
+   "parts": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rtroqid/parts.jpg",
+   "renoTl": {
+    "strip": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rtroqid/cut/reno_strip.jpg",
+    "works": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx3rtroqid/cut/reno_works.jpg"
+   }
+  },
+  {
+   "id": "r_mx4d5j3s",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4d5j3s/out.jpg",
+   "created": 1796109409196,
+   "camera": {
+    "pos": [
+     50,
+     58,
+     92
+    ],
+    "target": [
+     -2,
+     4,
+     2
+    ],
+    "fov": 34
+   },
+   "aspect": "16:9",
+   "volumes": [
+    {
+     "id": "court",
+     "name": "Cloister",
+     "shape": "courtyard",
+     "x": 0,
+     "z": 0,
+     "w": 30,
+     "d": 30,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "pav",
+     "name": "Pavilion",
+     "x": 0,
+     "z": 0,
+     "w": 8,
+     "d": 8,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "pyr",
+     "name": "Pavilion roof",
+     "shape": "pyramid",
+     "x": 0,
+     "z": 0,
+     "w": 8.6,
+     "d": 8.6,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 5,
+     "rot": 0,
+     "idIndex": 2
+    },
+    {
+     "id": "tower",
+     "name": "Tower",
+     "shape": "cylinder",
+     "x": 18,
+     "z": -18,
+     "w": 7,
+     "d": 7,
+     "floors": 6,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    },
+    {
+     "id": "spire",
+     "name": "Spire",
+     "shape": "cone",
+     "x": 18,
+     "z": -18,
+     "w": 7.4,
+     "d": 7.4,
+     "floors": 1,
+     "floorH": 9,
+     "y0": 24,
+     "rot": 0,
+     "idIndex": 4
+    },
+    {
+     "id": "market",
+     "name": "Market hall",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 5
+    },
+    {
+     "id": "vault",
+     "name": "Market vault",
+     "shape": "vault",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 8,
+     "rot": 0,
+     "idIndex": 6
+    },
+    {
+     "id": "hall",
+     "name": "Pitched hall",
+     "shape": "gable",
+     "x": 27,
+     "z": 8,
+     "w": 18,
+     "d": 12,
+     "floors": 1,
+     "floorH": 8,
+     "y0": 0,
+     "rot": 90,
+     "idIndex": 7
+    },
+    {
+     "id": "gate",
+     "name": "Gate",
+     "shape": "arch",
+     "x": 0,
+     "z": 24,
+     "w": 11,
+     "d": 3,
+     "floors": 1,
+     "floorH": 10,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 8
+    },
+    {
+     "id": "ramp",
+     "name": "Stepped ramp",
+     "shape": "wedge",
+     "x": -27,
+     "z": 24,
+     "w": 12,
+     "d": 10,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 9
+    }
+   ],
+   "styleId": "brutalist",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "weatherId": "clear",
+   "extra": "",
+   "ms": 23676,
+   "capFov": 30.769293133180103
+  },
+  {
+   "id": "r_mx4d674v",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4d674v/out.jpg",
+   "created": 1796109462570,
+   "camera": {
+    "pos": [
+     50,
+     58,
+     92
+    ],
+    "target": [
+     -2,
+     4,
+     2
+    ],
+    "fov": 34
+   },
+   "aspect": "16:9",
+   "volumes": [
+    {
+     "id": "court",
+     "name": "Cloister",
+     "shape": "courtyard",
+     "x": 0,
+     "z": 0,
+     "w": 30,
+     "d": 30,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "pav",
+     "name": "Pavilion",
+     "x": 0,
+     "z": 0,
+     "w": 8,
+     "d": 8,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "pyr",
+     "name": "Pavilion roof",
+     "shape": "pyramid",
+     "x": 0,
+     "z": 0,
+     "w": 8.6,
+     "d": 8.6,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 5,
+     "rot": 0,
+     "idIndex": 2
+    },
+    {
+     "id": "tower",
+     "name": "Tower",
+     "shape": "cylinder",
+     "x": 18,
+     "z": -18,
+     "w": 7,
+     "d": 7,
+     "floors": 6,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    },
+    {
+     "id": "spire",
+     "name": "Spire",
+     "shape": "cone",
+     "x": 18,
+     "z": -18,
+     "w": 7.4,
+     "d": 7.4,
+     "floors": 1,
+     "floorH": 9,
+     "y0": 24,
+     "rot": 0,
+     "idIndex": 4
+    },
+    {
+     "id": "market",
+     "name": "Market hall",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 5
+    },
+    {
+     "id": "vault",
+     "name": "Market vault",
+     "shape": "vault",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 8,
+     "rot": 0,
+     "idIndex": 6
+    },
+    {
+     "id": "hall",
+     "name": "Pitched hall",
+     "shape": "gable",
+     "x": 27,
+     "z": 8,
+     "w": 18,
+     "d": 12,
+     "floors": 1,
+     "floorH": 8,
+     "y0": 0,
+     "rot": 90,
+     "idIndex": 7
+    },
+    {
+     "id": "gate",
+     "name": "Gate",
+     "shape": "arch",
+     "x": 0,
+     "z": 24,
+     "w": 11,
+     "d": 3,
+     "floors": 1,
+     "floorH": 10,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 8
+    },
+    {
+     "id": "ramp",
+     "name": "Stepped ramp",
+     "shape": "wedge",
+     "x": -27,
+     "z": 24,
+     "w": 12,
+     "d": 10,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 9
+    }
+   ],
+   "styleId": "cyberpunk",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "weatherId": "clear",
+   "extra": "",
+   "ms": 45936,
+   "capFov": 30.769293133180103
+  },
+  {
+   "id": "r_mx4d7aqv",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4d7aqv/out.jpg",
+   "created": 1796109521419,
+   "camera": {
+    "pos": [
+     50,
+     58,
+     92
+    ],
+    "target": [
+     -2,
+     4,
+     2
+    ],
+    "fov": 34
+   },
+   "aspect": "16:9",
+   "volumes": [
+    {
+     "id": "court",
+     "name": "Cloister",
+     "shape": "courtyard",
+     "x": 0,
+     "z": 0,
+     "w": 30,
+     "d": 30,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "pav",
+     "name": "Pavilion",
+     "x": 0,
+     "z": 0,
+     "w": 8,
+     "d": 8,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "pyr",
+     "name": "Pavilion roof",
+     "shape": "pyramid",
+     "x": 0,
+     "z": 0,
+     "w": 8.6,
+     "d": 8.6,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 5,
+     "rot": 0,
+     "idIndex": 2
+    },
+    {
+     "id": "tower",
+     "name": "Tower",
+     "shape": "cylinder",
+     "x": 18,
+     "z": -18,
+     "w": 7,
+     "d": 7,
+     "floors": 6,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    },
+    {
+     "id": "spire",
+     "name": "Spire",
+     "shape": "cone",
+     "x": 18,
+     "z": -18,
+     "w": 7.4,
+     "d": 7.4,
+     "floors": 1,
+     "floorH": 9,
+     "y0": 24,
+     "rot": 0,
+     "idIndex": 4
+    },
+    {
+     "id": "market",
+     "name": "Market hall",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 5
+    },
+    {
+     "id": "vault",
+     "name": "Market vault",
+     "shape": "vault",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 8,
+     "rot": 0,
+     "idIndex": 6
+    },
+    {
+     "id": "hall",
+     "name": "Pitched hall",
+     "shape": "gable",
+     "x": 27,
+     "z": 8,
+     "w": 18,
+     "d": 12,
+     "floors": 1,
+     "floorH": 8,
+     "y0": 0,
+     "rot": 90,
+     "idIndex": 7
+    },
+    {
+     "id": "gate",
+     "name": "Gate",
+     "shape": "arch",
+     "x": 0,
+     "z": 24,
+     "w": 11,
+     "d": 3,
+     "floors": 1,
+     "floorH": 10,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 8
+    },
+    {
+     "id": "ramp",
+     "name": "Stepped ramp",
+     "shape": "wedge",
+     "x": -27,
+     "z": 24,
+     "w": 12,
+     "d": 10,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 9
+    }
+   ],
+   "styleId": "solarpunk",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "weatherId": "clear",
+   "extra": "",
+   "ms": 53370,
+   "capFov": 30.769293133180103
+  },
+  {
+   "id": "r_mx4d8kgw",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4d8kgw/out.jpg",
+   "created": 1796109581150,
+   "camera": {
+    "pos": [
+     50,
+     58,
+     92
+    ],
+    "target": [
+     -2,
+     4,
+     2
+    ],
+    "fov": 34
+   },
+   "aspect": "16:9",
+   "volumes": [
+    {
+     "id": "court",
+     "name": "Cloister",
+     "shape": "courtyard",
+     "x": 0,
+     "z": 0,
+     "w": 30,
+     "d": 30,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "pav",
+     "name": "Pavilion",
+     "x": 0,
+     "z": 0,
+     "w": 8,
+     "d": 8,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "pyr",
+     "name": "Pavilion roof",
+     "shape": "pyramid",
+     "x": 0,
+     "z": 0,
+     "w": 8.6,
+     "d": 8.6,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 5,
+     "rot": 0,
+     "idIndex": 2
+    },
+    {
+     "id": "tower",
+     "name": "Tower",
+     "shape": "cylinder",
+     "x": 18,
+     "z": -18,
+     "w": 7,
+     "d": 7,
+     "floors": 6,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    },
+    {
+     "id": "spire",
+     "name": "Spire",
+     "shape": "cone",
+     "x": 18,
+     "z": -18,
+     "w": 7.4,
+     "d": 7.4,
+     "floors": 1,
+     "floorH": 9,
+     "y0": 24,
+     "rot": 0,
+     "idIndex": 4
+    },
+    {
+     "id": "market",
+     "name": "Market hall",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 5
+    },
+    {
+     "id": "vault",
+     "name": "Market vault",
+     "shape": "vault",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 8,
+     "rot": 0,
+     "idIndex": 6
+    },
+    {
+     "id": "hall",
+     "name": "Pitched hall",
+     "shape": "gable",
+     "x": 27,
+     "z": 8,
+     "w": 18,
+     "d": 12,
+     "floors": 1,
+     "floorH": 8,
+     "y0": 0,
+     "rot": 90,
+     "idIndex": 7
+    },
+    {
+     "id": "gate",
+     "name": "Gate",
+     "shape": "arch",
+     "x": 0,
+     "z": 24,
+     "w": 11,
+     "d": 3,
+     "floors": 1,
+     "floorH": 10,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 8
+    },
+    {
+     "id": "ramp",
+     "name": "Stepped ramp",
+     "shape": "wedge",
+     "x": -27,
+     "z": 24,
+     "w": 12,
+     "d": 10,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 9
+    }
+   ],
+   "styleId": "gothic",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "weatherId": "clear",
+   "extra": "",
+   "ms": 53888,
+   "capFov": 30.769293133180103
+  },
+  {
+   "id": "r_mx4d9ufq",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4d9ufq/out.jpg",
+   "created": 1796109640980,
+   "camera": {
+    "pos": [
+     50,
+     58,
+     92
+    ],
+    "target": [
+     -2,
+     4,
+     2
+    ],
+    "fov": 34
+   },
+   "aspect": "16:9",
+   "volumes": [
+    {
+     "id": "court",
+     "name": "Cloister",
+     "shape": "courtyard",
+     "x": 0,
+     "z": 0,
+     "w": 30,
+     "d": 30,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "pav",
+     "name": "Pavilion",
+     "x": 0,
+     "z": 0,
+     "w": 8,
+     "d": 8,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "pyr",
+     "name": "Pavilion roof",
+     "shape": "pyramid",
+     "x": 0,
+     "z": 0,
+     "w": 8.6,
+     "d": 8.6,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 5,
+     "rot": 0,
+     "idIndex": 2
+    },
+    {
+     "id": "tower",
+     "name": "Tower",
+     "shape": "cylinder",
+     "x": 18,
+     "z": -18,
+     "w": 7,
+     "d": 7,
+     "floors": 6,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    },
+    {
+     "id": "spire",
+     "name": "Spire",
+     "shape": "cone",
+     "x": 18,
+     "z": -18,
+     "w": 7.4,
+     "d": 7.4,
+     "floors": 1,
+     "floorH": 9,
+     "y0": 24,
+     "rot": 0,
+     "idIndex": 4
+    },
+    {
+     "id": "market",
+     "name": "Market hall",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 5
+    },
+    {
+     "id": "vault",
+     "name": "Market vault",
+     "shape": "vault",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 8,
+     "rot": 0,
+     "idIndex": 6
+    },
+    {
+     "id": "hall",
+     "name": "Pitched hall",
+     "shape": "gable",
+     "x": 27,
+     "z": 8,
+     "w": 18,
+     "d": 12,
+     "floors": 1,
+     "floorH": 8,
+     "y0": 0,
+     "rot": 90,
+     "idIndex": 7
+    },
+    {
+     "id": "gate",
+     "name": "Gate",
+     "shape": "arch",
+     "x": 0,
+     "z": 24,
+     "w": 11,
+     "d": 3,
+     "floors": 1,
+     "floorH": 10,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 8
+    },
+    {
+     "id": "ramp",
+     "name": "Stepped ramp",
+     "shape": "wedge",
+     "x": -27,
+     "z": 24,
+     "w": 12,
+     "d": 10,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 9
+    }
+   ],
+   "styleId": "artdeco",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "weatherId": "clear",
+   "extra": "",
+   "ms": 54367,
+   "capFov": 30.769293133180103
+  },
+  {
+   "id": "r_mx4db49l",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4db49l/out.jpg",
+   "created": 1796109668688,
+   "camera": {
+    "pos": [
+     50,
+     58,
+     92
+    ],
+    "target": [
+     -2,
+     4,
+     2
+    ],
+    "fov": 34
+   },
+   "aspect": "16:9",
+   "volumes": [
+    {
+     "id": "court",
+     "name": "Cloister",
+     "shape": "courtyard",
+     "x": 0,
+     "z": 0,
+     "w": 30,
+     "d": 30,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "pav",
+     "name": "Pavilion",
+     "x": 0,
+     "z": 0,
+     "w": 8,
+     "d": 8,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "pyr",
+     "name": "Pavilion roof",
+     "shape": "pyramid",
+     "x": 0,
+     "z": 0,
+     "w": 8.6,
+     "d": 8.6,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 5,
+     "rot": 0,
+     "idIndex": 2
+    },
+    {
+     "id": "tower",
+     "name": "Tower",
+     "shape": "cylinder",
+     "x": 18,
+     "z": -18,
+     "w": 7,
+     "d": 7,
+     "floors": 6,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    },
+    {
+     "id": "spire",
+     "name": "Spire",
+     "shape": "cone",
+     "x": 18,
+     "z": -18,
+     "w": 7.4,
+     "d": 7.4,
+     "floors": 1,
+     "floorH": 9,
+     "y0": 24,
+     "rot": 0,
+     "idIndex": 4
+    },
+    {
+     "id": "market",
+     "name": "Market hall",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 5
+    },
+    {
+     "id": "vault",
+     "name": "Market vault",
+     "shape": "vault",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 8,
+     "rot": 0,
+     "idIndex": 6
+    },
+    {
+     "id": "hall",
+     "name": "Pitched hall",
+     "shape": "gable",
+     "x": 27,
+     "z": 8,
+     "w": 18,
+     "d": 12,
+     "floors": 1,
+     "floorH": 8,
+     "y0": 0,
+     "rot": 90,
+     "idIndex": 7
+    },
+    {
+     "id": "gate",
+     "name": "Gate",
+     "shape": "arch",
+     "x": 0,
+     "z": 24,
+     "w": 11,
+     "d": 3,
+     "floors": 1,
+     "floorH": 10,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 8
+    },
+    {
+     "id": "ramp",
+     "name": "Stepped ramp",
+     "shape": "wedge",
+     "x": -27,
+     "z": 24,
+     "w": 12,
+     "d": 10,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 9
+    }
+   ],
+   "styleId": "adobe",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "weatherId": "clear",
+   "extra": "",
+   "ms": 22654,
+   "capFov": 30.769293133180103
+  },
+  {
+   "id": "r_mx4dbqlm",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4dbqlm/out.jpg",
+   "created": 1796109715272,
+   "camera": {
+    "pos": [
+     50,
+     58,
+     92
+    ],
+    "target": [
+     -2,
+     4,
+     2
+    ],
+    "fov": 34
+   },
+   "aspect": "16:9",
+   "volumes": [
+    {
+     "id": "court",
+     "name": "Cloister",
+     "shape": "courtyard",
+     "x": 0,
+     "z": 0,
+     "w": 30,
+     "d": 30,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "pav",
+     "name": "Pavilion",
+     "x": 0,
+     "z": 0,
+     "w": 8,
+     "d": 8,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "pyr",
+     "name": "Pavilion roof",
+     "shape": "pyramid",
+     "x": 0,
+     "z": 0,
+     "w": 8.6,
+     "d": 8.6,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 5,
+     "rot": 0,
+     "idIndex": 2
+    },
+    {
+     "id": "tower",
+     "name": "Tower",
+     "shape": "cylinder",
+     "x": 18,
+     "z": -18,
+     "w": 7,
+     "d": 7,
+     "floors": 6,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    },
+    {
+     "id": "spire",
+     "name": "Spire",
+     "shape": "cone",
+     "x": 18,
+     "z": -18,
+     "w": 7.4,
+     "d": 7.4,
+     "floors": 1,
+     "floorH": 9,
+     "y0": 24,
+     "rot": 0,
+     "idIndex": 4
+    },
+    {
+     "id": "market",
+     "name": "Market hall",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 5
+    },
+    {
+     "id": "vault",
+     "name": "Market vault",
+     "shape": "vault",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 8,
+     "rot": 0,
+     "idIndex": 6
+    },
+    {
+     "id": "hall",
+     "name": "Pitched hall",
+     "shape": "gable",
+     "x": 27,
+     "z": 8,
+     "w": 18,
+     "d": 12,
+     "floors": 1,
+     "floorH": 8,
+     "y0": 0,
+     "rot": 90,
+     "idIndex": 7
+    },
+    {
+     "id": "gate",
+     "name": "Gate",
+     "shape": "arch",
+     "x": 0,
+     "z": 24,
+     "w": 11,
+     "d": 3,
+     "floors": 1,
+     "floorH": 10,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 8
+    },
+    {
+     "id": "ramp",
+     "name": "Stepped ramp",
+     "shape": "wedge",
+     "x": -27,
+     "z": 24,
+     "w": 12,
+     "d": 10,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 9
+    }
+   ],
+   "styleId": "masstimber",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "weatherId": "clear",
+   "extra": "",
+   "ms": 40299,
+   "capFov": 30.769293133180103
+  },
+  {
+   "id": "r_mx4dcrn1",
+   "url": "https://www.gstatic.com/aistudio/starter-apps/architectural_build_engine_ec4b86f5e5/default/renders/r_mx4dcrn1/out.jpg",
+   "created": 1796109780760,
+   "camera": {
+    "pos": [
+     50,
+     58,
+     92
+    ],
+    "target": [
+     -2,
+     4,
+     2
+    ],
+    "fov": 34
+   },
+   "aspect": "16:9",
+   "volumes": [
+    {
+     "id": "court",
+     "name": "Cloister",
+     "shape": "courtyard",
+     "x": 0,
+     "z": 0,
+     "w": 30,
+     "d": 30,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 0
+    },
+    {
+     "id": "pav",
+     "name": "Pavilion",
+     "x": 0,
+     "z": 0,
+     "w": 8,
+     "d": 8,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 1
+    },
+    {
+     "id": "pyr",
+     "name": "Pavilion roof",
+     "shape": "pyramid",
+     "x": 0,
+     "z": 0,
+     "w": 8.6,
+     "d": 8.6,
+     "floors": 1,
+     "floorH": 4,
+     "y0": 5,
+     "rot": 0,
+     "idIndex": 2
+    },
+    {
+     "id": "tower",
+     "name": "Tower",
+     "shape": "cylinder",
+     "x": 18,
+     "z": -18,
+     "w": 7,
+     "d": 7,
+     "floors": 6,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 3
+    },
+    {
+     "id": "spire",
+     "name": "Spire",
+     "shape": "cone",
+     "x": 18,
+     "z": -18,
+     "w": 7.4,
+     "d": 7.4,
+     "floors": 1,
+     "floorH": 9,
+     "y0": 24,
+     "rot": 0,
+     "idIndex": 4
+    },
+    {
+     "id": "market",
+     "name": "Market hall",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 2,
+     "floorH": 4,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 5
+    },
+    {
+     "id": "vault",
+     "name": "Market vault",
+     "shape": "vault",
+     "x": -27,
+     "z": 0,
+     "w": 12,
+     "d": 26,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 8,
+     "rot": 0,
+     "idIndex": 6
+    },
+    {
+     "id": "hall",
+     "name": "Pitched hall",
+     "shape": "gable",
+     "x": 27,
+     "z": 8,
+     "w": 18,
+     "d": 12,
+     "floors": 1,
+     "floorH": 8,
+     "y0": 0,
+     "rot": 90,
+     "idIndex": 7
+    },
+    {
+     "id": "gate",
+     "name": "Gate",
+     "shape": "arch",
+     "x": 0,
+     "z": 24,
+     "w": 11,
+     "d": 3,
+     "floors": 1,
+     "floorH": 10,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 8
+    },
+    {
+     "id": "ramp",
+     "name": "Stepped ramp",
+     "shape": "wedge",
+     "x": -27,
+     "z": 24,
+     "w": 12,
+     "d": 10,
+     "floors": 1,
+     "floorH": 5,
+     "y0": 0,
+     "rot": 0,
+     "idIndex": 9
+    }
+   ],
+   "styleId": "clay",
+   "settingId": "plaza",
+   "lightId": "golden",
+   "weatherId": "clear",
+   "extra": "",
+   "ms": 57558,
+   "capFov": 30.769293133180103
+  }
+ ]
+}

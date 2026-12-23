@@ -1,0 +1,8 @@
+{
+  "name": "Remix Arch Build Engine",
+  "description": "Turn 3D gray-box massing and site photos into photoreal architecture with Nano Banana 3. Relight, renovate, cut open floors, and animate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
